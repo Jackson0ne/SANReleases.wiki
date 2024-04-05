@@ -1,22 +1,13 @@
-<p align="center">
-    <img width="75%" src="https://github.com/Jackson0ne/SANReleases/assets/73694667/50719ab5-805c-4172-89bf-dd94b2f941cd">
-</p>
-
-<ul>
-    <h3><a href="https://github.com/Jackson0ne/SANReleases/wiki/Home">Steam Achievement Notifier (V1.9)</strong></a></h3>
-    <details>
-        <summary>
-            <a href="https://github.com/Jackson0ne/SANReleases/wiki/Home-Screen">Home Screen</a>
-        </summary>
-    </details>
-    <details>
-        <summary>
-            <a href="https://github.com/Jackson0ne/SANReleases/wiki/Settings">Settings</a>
-        </summary>
-    </details>
-    <details>
-        <summary>
-            <a href="https://github.com/Jackson0ne/SANReleases/wiki/Customiser">Customiser</a>
-        </summary>
-    </details>
-</ul>
+- [Steam Achievement Notifier (V1.9)](https://github.com/Jackson0ne/SANReleases/wiki/Home)
+    - [Home Screen](https://github.com/Jackson0ne/SANReleases/wiki/Home-Screen)
+        - [Settings](https://github.com/Jackson0ne/SANReleases/wiki/Home-Screen/Settings)
+        - [Close](https://github.com/Jackson0ne/SANReleases/wiki/Home-Screen/Close)
+        - [Game Display](https://github.com/Jackson0ne/SANReleases/wiki/Home-Screen/Game-Display)
+        - [Select Theme](https://github.com/Jackson0ne/SANReleases/wiki/Home-Screen/Select-Theme)
+        - [Customise](https://github.com/Jackson0ne/SANReleases/wiki/Home-Screen/Customise)
+        - [Show Test Notification](https://github.com/Jackson0ne/SANReleases/wiki/Home-Screen/Show-Test-Notification)
+        - [Ko-Fi](https://github.com/Jackson0ne/SANReleases/wiki/Home-Screen/Ko-Fi)
+        - [Discord](https://github.com/Jackson0ne/SANReleases/wiki/Home-Screen/Discord)
+        - [GitHub](https://github.com/Jackson0ne/SANReleases/wiki/Home-Screen/GitHub)
+    - [Settings](https://github.com/Jackson0ne/SANReleases/wiki/Settings)
+    - [Customiser](https://github.com/Jackson0ne/SANReleases/wiki/Customiser)
