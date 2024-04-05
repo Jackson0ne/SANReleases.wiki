@@ -2,8 +2,6 @@
 <img width="75%" src="https://github.com/Jackson0ne/SANReleases/assets/73694667/50719ab5-805c-4172-89bf-dd94b2f941cd">
 </p>
 
-<h1 align="center">Home Screen (V1.9)</h1>
-
 <h3><img src="https://github.com/Jackson0ne/SANReleases/assets/73694667/3d06362a-a9bd-4819-91bd-4a992cdad0c6" width="20px"> Settings</h3>
 
 <h3><img src="https://github.com/Jackson0ne/SANReleases/assets/73694667/463fa641-798e-488f-a794-7ffd8b305aa3" width="20px"> Close</h3>
