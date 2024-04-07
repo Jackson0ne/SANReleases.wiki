@@ -1,13 +1,10 @@
 <br>
-<br/>
 
 ***
 
 <p align="center" width="75%">
 <a href="https://github.com/Jackson0ne/SANReleases/wiki/Home"><img src="https://github.com/Jackson0ne/SANReleases/assets/73694667/3db9c36a-1ef6-4a8f-83af-08e0aa2503d3"></a>
 </p>
-
-***
 
 <details>
 <summary>🏠 Home Screen</summary>
@@ -26,8 +23,6 @@
 </ul>
 </details>
 
-***
-
 <details>
 <summary>⚙ Settings Menu</summary>
 
@@ -39,8 +34,6 @@
 <li><a href="https://github.com/Jackson0ne/SANReleases/wiki/Disable-Hardware-Acceleration">Disable Hardware Acceleration</a></li>
 <ul>
 </details>
-
-***
 
 <details>
 <summary>🎨 Customiser Menu</summary>
@@ -54,8 +47,6 @@
 </ul>
 </details>
 
-***
-
 <details>
 <summary>🖱 System Tray</summary>
 
@@ -67,5 +58,3 @@
 <li><a href=""></a></li>
 </ul>
 </details>
-
-***
