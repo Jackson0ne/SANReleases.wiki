@@ -1,13 +1,16 @@
 <br>
-<br>
+<br/>
+
+***
 
 <p align="center" width="75%">
-<img src="https://github.com/Jackson0ne/SANReleases/assets/73694667/3db9c36a-1ef6-4a8f-83af-08e0aa2503d3">
+<a href="https://github.com/Jackson0ne/SANReleases/wiki/Home"><img src="https://github.com/Jackson0ne/SANReleases/assets/73694667/3db9c36a-1ef6-4a8f-83af-08e0aa2503d3"></a>
 </p>
 
-<a href="https://github.com/Jackson0ne/SANReleases/wiki/Home">Steam Achievement Notifier (V1.9)</a></li>
+***
+
 <details>
-<summary><a href="https://github.com/Jackson0ne/SANReleases/wiki/Home-Screen">Home Screen</a></summary>
+<summary>🏠 Home Screen</summary>
 
 <ul>
 <li><a href="https://github.com/Jackson0ne/SANReleases/wiki/Home-Screen/Settings">Settings</a></li>
@@ -23,20 +26,24 @@
 </ul>
 </details>
 
+***
+
 <details>
-<summary><a href="https://github.com/Jackson0ne/SANReleases/wiki/Settings">Settings</a></summary>
+<summary>⚙ Settings Menu</summary>
 
 <ul>
-<li><a href="https://github.com/Jackson0ne/SANReleases/wiki/Settings/Language">Language</a></li>
-<li><a href="https://github.com/Jackson0ne/SANReleases/wiki/Home-Screen/Create-Desktop-Shortcut">Create Desktop Shortcut</a></li>
-<li><a href="https://github.com/Jackson0ne/SANReleases/wiki/Home-Screen/Start-at-Login">Start at Login</a></li>
-<li><a href="https://github.com/Jackson0ne/SANReleases/wiki/Home-Screen/Start-Minimised">Start Minimised</a></li>
-<li><a href="https://github.com/Jackson0ne/SANReleases/wiki/Home-Screen/Disable-Hardware-Acceleration">Disable Hardware Acceleration</a></li>
+<li><a href="https://github.com/Jackson0ne/SANReleases/wiki/Language">Language</a></li>
+<li><a href="https://github.com/Jackson0ne/SANReleases/wiki/Create-Desktop-Shortcut">Create Desktop Shortcut</a></li>
+<li><a href="https://github.com/Jackson0ne/SANReleases/wiki/Start-at-Login">Start at Login</a></li>
+<li><a href="https://github.com/Jackson0ne/SANReleases/wiki/Start-Minimised">Start Minimised</a></li>
+<li><a href="https://github.com/Jackson0ne/SANReleases/wiki/Disable-Hardware-Acceleration">Disable Hardware Acceleration</a></li>
 <ul>
 </details>
 
+***
+
 <details>
-<summary><a href="https://github.com/Jackson0ne/SANReleases/wiki/Customiser">Customiser</a></summary>
+<summary>🎨 Customiser Menu</summary>
 
 <ul>
 <li><a href=""></a></li>
@@ -46,3 +53,19 @@
 <li><a href=""></a></li>
 </ul>
 </details>
+
+***
+
+<details>
+<summary>🖱 System Tray</summary>
+
+<ul>
+<li><a href=""></a></li>
+<li><a href=""></a></li>
+<li><a href=""></a></li>
+<li><a href=""></a></li>
+<li><a href=""></a></li>
+</ul>
+</details>
+
+***
