@@ -1,7 +1,7 @@
 <br>
 <br>
 
-<p align="center">
+<p align="center" width="75%">
 <img src="https://github.com/Jackson0ne/SANReleases/assets/73694667/3db9c36a-1ef6-4a8f-83af-08e0aa2503d3">
 </p>
 
